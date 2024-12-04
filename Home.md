@@ -1,0 +1,34 @@
+# Abstract Classes and Interfaces
+# Abstraction
+# Access Modifier (Public, Private, Protected)
+# Attribute/Properties
+# Class Variables
+# Classes 
+# Objects
+# Collections and Iterators
+# Constructor 
+# Destructors 
+# Design Patterns
+# Encapsulation
+# Exception Handling
+# File I/O in OOP
+# Friends
+# Generics and Templates
+# Inheritance
+# Instance Variable
+# Member Variable
+# Memory Management (Garbage Collection, Pointers)
+# Method Overloading
+# Method
+# Multiple Inheritance
+# Multithreading in OOP (time permitting)
+# Object Relationships (Association, Aggregation, Composition)
+# Object-Oriented Design Principles
+# Operator Overloading
+# Overloading
+# Polymorphism
+# SOLID Principles
+# Static (Methods and Variables)
+# Testing in OOP (Unit Testing, Test-Driven Development)
+# UML Diagrams and Modeling
+# Virtual
