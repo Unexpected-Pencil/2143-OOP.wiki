@@ -1,16 +1,16 @@
-# Abstract Classes and Interfaces
-# Abstraction
-# Access Modifier (Public, Private, Protected)
-# Attribute/Properties
-# Class Variables
-# Classes 
-# Objects
-# Collections and Iterators
-# Constructor 
-# Destructors 
-# Design Patterns
-# Encapsulation
-# Exception Handling
+### Abstract Classes and Interfaces
+### Abstraction
+### Access Modifier (Public, Private, Protected)
+### Attribute/Properties
+### Class Variables
+### Classes 
+### Objects
+### Collections and Iterators
+### Constructor 
+### Destructors 
+### Design Patterns
+### Encapsulation
+### Exception Handling
 # File I/O in OOP
 # Friends
 # Generics and Templates
