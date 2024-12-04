@@ -1,6 +1,6 @@
 ### [[Abstract Classes and Interfaces| Abstract Classes and Interfaces]]
 ### Abstraction
-### Access Modifier (Public, Private, Protected)
+### Access Modifiers _(Public, Private, Protected)_
 ### Attribute/Properties
 ### Class Variables
 ### Classes 
