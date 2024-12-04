@@ -12,7 +12,7 @@
 ### Encapsulation
 ### Exception Handling
 # File I/O in OOP
-# Friends
+# Friend Keyword
 # Generics and Templates
 # Inheritance
 # Instance Variable
