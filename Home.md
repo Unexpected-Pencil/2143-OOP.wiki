@@ -6,17 +6,17 @@
 ### [[Classes | Classes]] 
 ### [[Objects | Objects]]
 ### [[Collections and Iterators | Collections and Iterators]]
-### [[Constructor | Constructor]]
-### Destructors 
-### Design Patterns
-### Encapsulation
-### Exception Handling
-### File I/O in OOP
-### Friend Keyword
-### Generics and Templates
-### Inheritance
-### Instance Variable
-### Member Variable
+### [[Constructors | Constructors]]
+### [[Destructors  | Destructors]]
+### [[Design Patterns | Design Patterns ]]
+### [[Encapsulation | Encapsulation]]
+### [[Exception Handling | Exception Handling]]
+### [[File I/O in OOP | File I/O in OOP]]
+### [[Friend Keyword | Friend Keyword]]
+### [[Generics and Templates | Generics and Templates]]
+### [[Inheritance | Inheritance]]
+### [[Instance Variable | Instance Variable]]
+### [[Member Variable | Member Variable]]
 ### Memory Management (Garbage Collection, Pointers)
 ### Method Overloading
 ### Method
