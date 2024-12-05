@@ -17,7 +17,7 @@
 ### [[Inheritance | Inheritance]]
 ### [[Instance Variable | Instance Variable]]
 ### [[Member Variable | Member Variable]]
-### Memory Management (Garbage Collection, Pointers)
+### [[Memory Management (Garbage Collection, Pointers) | Memory Management (Garbage Collection, Pointers)]]
 ### Method Overloading
 ### Method
 ### Multiple Inheritance
