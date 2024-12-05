@@ -26,9 +26,9 @@
 ### [[Object-Oriented Design Principles | Object-Oriented Design Principles]]
 ### [[Operator Overloading | Operator Overloading]]
 ### [[Overloading | Overloading]]
-### Polymorphism
-### SOLID Principles
-### Static (Methods and Variables)
-### Testing in OOP (Unit Testing, Test-Driven Development)
-### UML Diagrams and Modeling
-### Virtual
+### [[Polymorphism | Polymorphism]]
+### [[SOLID Principles | SOLID Principles]]
+### [[Static (Methods and Variables) | Static (Methods and Variables)]]
+### [[Testing in OOP (Unit Testing, Test-Driven Development) | Testing in OOP (Unit Testing, Test-Driven Development)]]
+### [[UML Diagrams and Modeling | UML Diagrams and Modeling]]
+### [[Virtual | Virtual]]
