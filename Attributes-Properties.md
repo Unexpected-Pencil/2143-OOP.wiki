@@ -1,1 +1,2 @@
-a
+> Attributes or properties in object-oriented programming are defined for classes and objects such as a data element representing the quality or state of the class or object. Attributes are typically 
+![](https://i.sstatic.net/CwCfP.png)
