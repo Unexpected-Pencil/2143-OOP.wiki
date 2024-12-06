@@ -1,1 +1,2 @@
-k
+#### Definition
+>Abstract classes and interfaces are both used in object-oriented programming (OOP) to create maintainable code. They are both abstraction mechanisms that help separate components and define contracts for classes.
