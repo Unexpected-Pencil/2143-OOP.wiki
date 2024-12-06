@@ -19,7 +19,7 @@
 ### [[Memory Management (Garbage Collection, Pointers) | Memory Management (Garbage Collection, Pointers)]]
 ### [[Method Overloading | Method Overloading]]
 ### [[Method | Method]]
-### [[Multiple Inheritance | Multiple Inheritance]]
+### [[Multiple Inheritance | Object‐Oriented Design Principles ]]
 ### [[Multithreading in OOP (time permitting) | Multithreading in OOP (time permitting)]]
 ### [[Object Relationships (Association, Aggregation, Composition) | Object Relationships (Association, Aggregation, Composition)]]
 ### [[Object-Oriented Design Principles | Object‐Oriented Design Principles]]
