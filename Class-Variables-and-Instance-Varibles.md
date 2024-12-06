@@ -1,0 +1,3 @@
+> In class-based, object-oriented programming, a class variable is a variable defined in a class of which a single copy exists, regardless of how many instances of the class exist.
+> A instance variable, also known as an member variable or data member, is a variable that is declared within a class and is accessible by all methods of that class. Member variables are associated with a specific object and maintain their values for the lifetime of that object.  
+![](https://javaconceptoftheday.com/wp-content/uploads/2016/07/ClassVariableVsInstanceVariable.png)

@@ -1,2 +1,0 @@
-> In class-based, object-oriented programming, a class variable is a variable defined in a class of which a single copy exists, regardless of how many instances of the class exist. 
-![](https://javaconceptoftheday.com/wp-content/uploads/2016/07/ClassVariableVsInstanceVariable.png)
