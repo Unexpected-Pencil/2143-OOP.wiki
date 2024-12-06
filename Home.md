@@ -8,6 +8,7 @@
 ### [[Constructors | Constructors]]
 ### [[Destructors  | Destructors]]
 ### [[Design Patterns | Design Patterns ]]
+### [[Diamond Problem | Diamond Problem]]
 ### [[Encapsulation | Encapsulation]]
 ### [[Exception Handling | Exception Handling]]
 ### [[File I/O in OOP | File I/O in OOP]]
